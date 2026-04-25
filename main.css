@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    font-family: "Play", sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+  }
+
+body::-webkit-scrollbar{
+    width: 10px;
+}
+
+body::-webkit-scrollbar-track{
+    background-color: gray;
+}
+
+body::-webkit-scrollbar-thumb{
+    background-color: orangered;
+    border-radius: 10px;
+}
+
+/*nav bar styles*/
+.navbar{
+    width: 100%;
+    height: 85px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    background-color:beige;
+    top: 0;
+    z-index: 1;
+    position: sticky;
+    /*/border:1px solid green;*/
+}
+
+.inner-nav{
+   margin-left: 20px;
+   margin-right: 50px;
+}
+
+.choice{
+    text-decoration:none;
+    margin: 15px;
+    font-weight: bold;
+    color:brown;
+}
+
+/*nav bar styles*/
+
+/*home-image styles*/
+
+.home-image{
+    background-image:url(images/bg.jpg);
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content:flex-end;
+    align-items: center;
+}
+
+/*home-image styles*/
+
+/*home reviews*/
+
+.home-review{
+    width: 100%;
+    height: 225px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -60px;
+   /* border: 1px solid red;*/
+}
+
+.home-review-one{
+    width: 250px;
+    height: 100%;
+    margin-left: 30px;
+    margin-right: 30px;
+    background-color: white;
+   /* border: 1px solid blue;*/
+}
+
+.home-review-one-top{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(241, 212, 173);
+    /*border: 1px solid green;*/
+}
+
+
+.home-review-two img{
+    width: 90px;
+    height: 90px;
+    border-radius: 100%;
+    background-position: center;
+    /*border: 1px solid yellow;*/
+}
+
+.home-review-one-bottom{
+    width: 250px;
+    height: 135px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-color:beige;
+    color:rgb(63, 63, 226);
+    font-family: Tahoma;
+    
+    
+}
+/*home reviews*/
+
+
+/*home explore foods*/
+ 
+.explore-foods-outer{
+    width: 100%;
+    height: 770px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+   /* border: 1px solid blue;*/
+}
+
+.explore-foods-one{
+    width:1200px;
+    height: 385px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /*border: 1px solid green;*/
+}
+
+.explore-foods-inner{
+    width: 300px;
+    height: 330px;
+    margin: 35px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    color: white;
+   /* border: 1px solid red;*/
+}
+
+
+.bg1{
+    background-image: url(images/menu-pizza.jpg);
+    background-position: center;
+}
+
+.bg2{
+    background-image: url(images/burger.jpg);
+    background-position: center;
+}
+
+.bg3{
+    background-image: url(images/menu-momo.jpg);
+    background-position: center;
+}
+
+.bg4{
+    background-image: url(https://wallpapercave.com/wp/wp13004587.jpg);
+    background-position: center;
+}
+
+.bg5{
+    background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20220311/pngtree-healthy-homemade-fried-rice-image_1028148.jpg);
+    background-position: center;
+}
+
+.bg6{
+    background-image: url(https://img.pikbest.com/photo/20240927/chinese-noodles-with-shrimps-in-resturent-table---4k-photography_10889426.jpg!w700wp);
+    background-position: center;
+}
+/*home explore foods*/
+
+
+/*why choose us*/
+
+.values-outer{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+    /*border: 1px solid rebeccapurple;*/
+}
+
+.values-one{
+    width: 45%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color:#47b4d1;
+    border-radius: 15px;
+    /*border: 1px solid red;*/
+}
+
+.values-one ul li{
+    margin-bottom: 15px;
+    margin-left: 25px;
+    color:brown;
+    font-size: 16px;
+}
+
+.values-bg{
+    background-image: url(https://img.lanniuzai.com/oss/B5/DB/MTkyLjE2OC4xLjQ1MTU3MjkyMDY3NzcxOTM1NzExMTQwODI0MzEwODU5.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-left: -10px;
+ 
+}
+/*why choose us*/
+
+
+
+/*conplain*/
+
+.complain-outer{
+
+    width: 100%;
+    height: 500px;
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(https://c1.wallpaperflare.com/preview/511/827/748/kitchen-chief-restaurant-man.jpg);
+    background-position: center;
+    background-size: cover;
+    opacity: 80%;
+    /*border: 1px solid blue;*/
+}
+
+.complain-one{
+    width: 70%;
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+}
+
+/*conplain*/
+
+
+/*contact us*/
+
+.contact-outer{
+   width: 100%;
+   height: 400px;
+   background-color:rgb(243, 243, 237);
+   margin-top: 60px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+  /* border: 1px solid red;*/
+
+}
+
+.contact-one{
+   width:45%;
+   height: 300px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: space-between;
+   /*border: 1px solid green;*/
+}
+/*contact us*/
+
+/*footer*/
+.footer{
+
+    width: 100%;
+    height: 85px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    background-color:beige;
+    /*border:1px solid green;*/
+}
+
+.smedia{
+    width:60px;
+    height:60px;
+    margin: 10px;
+    /*border: 1px solid red;*/
+}
+
+.smedia img{
+    width:60px;
+    height:60px;
+    border-radius: 100%;
+}
+
+/*footer*/
